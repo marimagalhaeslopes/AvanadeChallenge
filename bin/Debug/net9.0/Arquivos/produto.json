@@ -1,0 +1,17 @@
+[
+  {
+    "Id": "1",
+    "Nome": "Notebook",
+    "Descricao": "Notebook Dell",
+    "Valor": "3500.00",
+    "Quantidade": "10"
+  },
+
+  {
+    "Id": "2",
+    "Nome": "Notebook",
+    "Descricao": "Notebook Dell Inspiron",
+    "Valor": "3500.00",
+    "Quantidade": "10"
+  }
+]
